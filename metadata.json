@@ -1,0 +1,6 @@
+{
+  "name": "Learning Arcade",
+  "description": "Multi-user interactive learning arcade with adaptive Mathematics (Skip Counting & Factors) and EVS Text-to-Exercise Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
